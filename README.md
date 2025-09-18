@@ -1,0 +1,1 @@
+A project focused on React Foundations. Run in terminal through localhost:3000
